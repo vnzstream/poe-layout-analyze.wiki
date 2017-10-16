@@ -15,7 +15,7 @@
 <li>if right side way was bottom-direction (only bottom without right-direction) and at the left room we got same way bottom-direction, layout recognized <b>[D] (exit bottom center, left side from waypoint)</b></li>
 <li>if right side way was right-direction (only right without bottom-direction) and at the left room (first 2 rooms) we got way top-direction, layout recognized <b>[E] (exit top left)</b></li>
 <li>if right side way was right-direction (or both right and bottom) and at the left room there is way bottom, layout recognized <b>[C] (exit top right)</b>, go back right side, check pictures with paths to clarify</li>
-<li>if right side way was right-direction (or both right and bottom) and at the left room we got left-direction, layout recognized <b>[F] (exit bottom center, right side from waypoint)</b></li>
+<li>if right side way was right-direction (or both right and bottom) and at the left room we got left-direction or top-direction, layout recognized <b>[F] (exit bottom center, right side from waypoint)</b></li>
 <li>well and only very-rare layout left <b>[G] (exit bottom center, but can be accessed from both left and right side)</b>, you should already be allowed to get there just following the algorithm, but to clarify stuff check out pictures with G layout below</li>
 </ol>
 
