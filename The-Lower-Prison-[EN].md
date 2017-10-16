@@ -22,7 +22,7 @@
 ## The Lower Prison layouts
 Click to expand, open images in new tab and zoom if you can't see something.
 
-Basically just all layout types with path according to algorithm, sometimes to clarify something I'm using reference to algorithm steps.
+Basically just all layout types with paths according to algorithm, sometimes to clarify something I'm using reference to algorithm steps.
 <details>
 <summary>Layout [A]</summary>
 [[https://raw.githubusercontent.com/vnzstream/poe-layout-analyze/master/lower-prison/A/1p.jpg]]
